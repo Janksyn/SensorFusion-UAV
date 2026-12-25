@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETED",
+  "duration_s": 60.005848305,
+  "received": {
+    "stereo": 900,
+    "radar": 3533
+  },
+  "rejected": {},
+  "observed_sequence_gaps": {},
+  "sequence_anomalies": {},
+  "buffer_counters": {
+    "accepted": 4433,
+    "rejected": 0,
+    "out_of_order": 0
+  },
+  "input_rate_hz": 73.87613249741558,
+  "snapshots": 901,
+  "target_rate_hz": 15.0,
+  "effective_rate_hz": 15.015203108543071,
+  "missed_deadlines": 0,
+  "mean_snapshot_processing_ms": 5.551090177580466,
+  "max_snapshot_processing_ms": 18.058108,
+  "mean_snapshot_interval_ms": 66.66736551333334,
+  "max_snapshot_interval_ms": 72.791102,
+  "mean_scheduling_delay_ms": 0.8012152386237514,
+  "max_scheduling_delay_ms": 7.12218,
+  "cpu_single_core_percent": 20.555320881901828,
+  "cpu_four_cores_percent": 5.138830220475457,
+  "physical_calibration_verified": false,
+  "mavlink_serialization_enabled": true,
+  "mavlink_transmission_enabled": false
+}

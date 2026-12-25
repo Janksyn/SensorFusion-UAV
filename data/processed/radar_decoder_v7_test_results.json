@@ -1,0 +1,11 @@
+{
+  "all_16_sectors": "PASS",
+  "default_entries": "PASS",
+  "field_independence": "PASS",
+  "individual_sector_cases": 256,
+  "header_and_height_fields": "PASS",
+  "counter_independence": "PASS",
+  "counter_cases": 256,
+  "invalid_payload_lengths": "PASS",
+  "overall": "PASS"
+}

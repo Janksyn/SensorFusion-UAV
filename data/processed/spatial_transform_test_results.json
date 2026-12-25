@@ -1,0 +1,14 @@
+{
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "status": "PASS",
+  "physical_calibration_verified": false,
+  "production_fusion_enabled": false,
+  "metrics": {
+    "distance_samples": 10000,
+    "maximum_distance_error_m": 5.684341886080802e-14,
+    "inverse_samples": 10000,
+    "maximum_inverse_error_m": 7.105427357601002e-15
+  }
+}

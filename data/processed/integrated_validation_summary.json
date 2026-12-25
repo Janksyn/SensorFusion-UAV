@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "checks": {
+    "sector_count": "PASS",
+    "angular_wrap": "PASS",
+    "empty_map_unknown": "PASS",
+    "multiple_sensor_evidence": "PASS",
+    "conservative_minimum": "PASS",
+    "no_false_association_confirmation": "PASS",
+    "stereo_only_preserved": "PASS",
+    "radar_only_preserved": "PASS",
+    "ground_separated": "PASS",
+    "wire_preserved": "PASS",
+    "unknown_preserved": "PASS",
+    "braking_equation": "PASS",
+    "potential_collision": "PASS",
+    "empty_risk_unknown": "PASS",
+    "transmission_disabled": "PASS",
+    "transmission_block": "PASS",
+    "dataset_message_count": "PASS",
+    "all_events_processed": "PASS",
+    "no_rejected_messages": "PASS",
+    "no_out_of_order_messages": "PASS",
+    "expired_observations_removed": "PASS",
+    "expired_map_unknown": "PASS"
+  },
+  "events": 1480,
+  "buffer_counters": {
+    "accepted": 1480,
+    "rejected": 0,
+    "out_of_order": 0
+  },
+  "input_rate_hz": 73.95323024668491,
+  "mean_processing_ms": 10.33052863445946,
+  "median_processing_ms": 9.7991125,
+  "p95_processing_ms": 13.999473,
+  "p99_processing_ms": 15.497661,
+  "max_processing_ms": 17.114276,
+  "mean_cpu_ms": 10.237630462162162,
+  "estimated_cpu_single_core_percent": 75.71058427487536,
+  "estimated_cpu_four_cores_percent": 18.92764606871884,
+  "throughput_events_s": 96.80046737049913,
+  "throughput_to_input_ratio": 1.3089417060972586,
+  "mean_mapped_observations": 148.75743243243244,
+  "sector_status_counts": {
+    "UNKNOWN": 141738,
+    "SINGLE_SENSOR": 62174,
+    "MULTI_SENSOR": 9208
+  },
+  "risk_scenario_counts": {
+    "UNKNOWN": 2,
+    "POTENTIAL_COLLISION": 1476,
+    "OBSTACLE_AHEAD": 2
+  },
+  "benchmark_excludes_disk_output": true,
+  "physical_calibration_verified": false,
+  "risk_parameters_are_synthetic": true,
+  "mavlink_transmission_enabled": false
+}

@@ -1,0 +1,55 @@
+{
+    "schema_version": 1,
+    "status": "preliminary",
+    "reference_clock": "CLOCK_MONOTONIC",
+    "architecture": "asynchronous_event_driven",
+    "validation_dataset": "20261225-131437_baseline",
+    "validation_duration_s": 20.016011392,
+    "streams": {
+        "stereo_scan": {
+            "frequency_hz": 15.000,
+            "latency_mean_ms": 21.7201,
+            "latency_p99_ms": 31.4334,
+            "max_interval_observed_ms": 72.1723,
+            "provisional_max_age_ms": 100
+        },
+        "0x1E62": {
+            "frequency_hz": 16.383,
+            "latency_mean_ms": 0.4786,
+            "latency_p99_ms": 2.1580,
+            "max_interval_observed_ms": 140.9407,
+            "provisional_max_age_ms": 150
+        },
+        "0x1E32": {
+            "frequency_hz": 8.186,
+            "latency_mean_ms": 0.3897,
+            "latency_p99_ms": 1.1471,
+            "max_interval_observed_ms": 220.2309,
+            "provisional_max_age_ms": 250
+        },
+        "0x1E61:ground_points": {
+            "frequency_hz": 16.381,
+            "latency_mean_ms": 1.1060,
+            "latency_p99_ms": 6.6377,
+            "max_interval_observed_ms": 157.0659,
+            "provisional_max_age_ms": 175
+        },
+        "0x1E61:pcla_obstacle_candidates": {
+            "frequency_hz": 15.283,
+            "latency_mean_ms": 5.6766,
+            "latency_p99_ms": 9.8702,
+            "max_interval_observed_ms": 158.0241,
+            "provisional_max_age_ms": 175
+        },
+        "0x1E61:wire_candidates": {
+            "frequency_hz": 2.548,
+            "latency_mean_ms": 0.8646,
+            "latency_p99_ms": 1.5995,
+            "max_interval_observed_ms": 501.0462,
+            "provisional_max_age_ms": 550
+        }
+    },
+    "expired_data_policy": "unknown_not_clear",
+    "physical_acquisition_sync_verified": false,
+    "spatial_calibration_verified": false
+}

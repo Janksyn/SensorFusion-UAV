@@ -1,0 +1,26 @@
+{
+    "schema_version": 1,
+    "calibration_status": "preliminary",
+    "reference_frame": {
+        "name": "stereo_midpoint_frd",
+        "origin": "Midpoint between camera lenses",
+        "x_positive": "forward",
+        "y_positive": "right",
+        "z_positive": "down",
+        "unit": "m"
+    },
+    "stereo": {
+        "mechanical_baseline_m": 0.175,
+        "calibrated_optical_baseline_m": 0.1860202,
+        "left_camera_position_m": [0.0, -0.0875, 0.0],
+        "right_camera_position_m": [0.0, 0.0875, 0.0]
+    },
+    "radar": {
+        "mechanical_position_estimate_m": [-0.160, 0.0875, -0.070],
+        "lateral_alignment_confirmed": false,
+        "vertical_offset_confirmed": false,
+        "rotation_matrix": null,
+        "coordinate_convention_verified": false,
+        "effective_measurement_origin_verified": false
+    }
+}

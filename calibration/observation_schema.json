@@ -1,0 +1,64 @@
+{
+    "schema_version": 1,
+    "status": "preliminary",
+    "target_frame": "stereo_midpoint_frd",
+    "distance_unit": "m",
+    "angle_unit": "deg",
+    "time_unit": "ns",
+    "clock": "CLOCK_MONOTONIC",
+    "observation_fields": [
+        "source",
+        "stream",
+        "sequence",
+        "frame_received_monotonic_ns",
+        "frame_id",
+        "observation_type",
+        "index",
+        "sensor_id",
+        "measurement_status",
+        "position_m",
+        "azimuth_deg",
+        "elevation_deg",
+        "axial_depth_m",
+        "horizontal_range_m",
+        "range_3d_m",
+        "reported_distance_m",
+        "raw_metric",
+        "raw_measurement"
+    ],
+    "stereo": {
+        "native_frame": "stereo_camera",
+        "representation": "angular_sector",
+        "distance_type": "axial_depth",
+        "lateral_position_method": "sector_center_projection",
+        "vertical_coordinate": null,
+        "invalid_measurement_policy": "unknown_not_clear"
+    },
+    "radar": {
+        "native_frame": "dji_radar",
+        "representations": {
+            "0x1E62": "avoidance_sector",
+            "0x1E32": "avoidance_sector",
+            "0x1E61:ground_points": "ground_point",
+            "0x1E61:pcla_obstacle_candidates": "obstacle_candidate",
+            "0x1E61:wire_candidates": "wire_candidate"
+        },
+        "coordinate_convention_verified": false,
+        "metric_interpretation_verified": false,
+        "default_sector_policy": "unknown_not_clear",
+        "nondefault_sector_policy": "unverified_measurement",
+        "preserve_all_points": true
+    },
+    "measurement_states": [
+        "REPORTED",
+        "CANDIDATE",
+        "UNKNOWN"
+    ],
+    "spatial_transform": {
+        "enabled": false,
+        "rotation_matrix": null,
+        "translation_m": null,
+        "calibration_verified": false
+    },
+    "fusion_enabled": false
+}
